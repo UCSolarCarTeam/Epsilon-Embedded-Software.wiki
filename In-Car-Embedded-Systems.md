@@ -22,8 +22,8 @@ The reason we have an Aux BMS is because the Orion BMS does not give enough info
 
 https://www.orionbms.com/products/orion-bms-original - BMS Datasheet
 
-link:References/TRI88.004v4-Users-Manual.pdf[TRI88.004v4-Users-Manual.pdf] - Motor Controller Datasheet
+[TRI88.004v4-Users-Manual.pdf](https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/blob/master/Documentation/References/TRI88.004v4-Users-Manual.pdf) - Motor Controller Datasheet
 
 https://www.dilithiumpower.com/ - MPPT Datasheet
 
-References/Gen5CanLayout.png[Gen5CanLayout.png] 
+[Gen5CanLayout.png](https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/blob/master/Documentation/References/Gen5CanLayout.png)
