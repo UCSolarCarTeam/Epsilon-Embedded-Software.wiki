@@ -12,7 +12,7 @@ Proprietary Systems:
 
 Gen5 CAN Layout
 ---------------
-image::References/Gen5CanLayout.png[]
+image::https://raw.githubusercontent.com/UCSolarCarTeam/Epsilon-Embedded-Software/master/Documentation/References/Gen5CanLayout.png
 
 
 
