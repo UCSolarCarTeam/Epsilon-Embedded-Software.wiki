@@ -15,7 +15,7 @@ Proprietary Systems:
 ![](https://raw.githubusercontent.com/UCSolarCarTeam/Epsilon-Embedded-Software/master/Documentation/References/Gen5CanLayout.png)
 
 
-### Notes
+#### Notes
 
 A proprietary system is a system that was bought from an outside source and contains software that we don't make changes to. 
 The reason we have an Aux BMS is because the Orion BMS does not give enough information to suit our needs.
