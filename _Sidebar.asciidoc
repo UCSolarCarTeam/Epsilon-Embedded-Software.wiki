@@ -18,7 +18,8 @@ CAN:::
 
 STM:::
 
-* link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/Compiling-and-Flashing-STM-Board[Compiling and Flashing]
+* https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/blob/master/Documentation/CompileFlashSTMBoard.adoc[CompileFlashSTMBoard]
+link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/Compiling-and-Flashing-STM-Board[Compiling and Flashing]
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/STM-Board-Documentation[Documentation]
 
 HAL:::
