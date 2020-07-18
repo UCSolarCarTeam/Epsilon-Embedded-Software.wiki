@@ -1,29 +1,26 @@
 = UC Solar Car Team - Embedded
 
-*System:*
+System:::
 
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/In-Car-Embedded-Systems[In Car Embedded Systems]
 
 
-*Boards:*
+Boards:::
 
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/AuxBMS[AuxBMS]
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/Driver-Controls[Driver Controls]
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/Lights[Lights]
 
-
-*CAN Related:*
+CAN Related:::
 
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/CAN[CAN]
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/CCS[CCS]
 
-
-*STM:*
+STM:::
 
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/Compiling-and-Flashing-STM-Board[Compiling and Flashing]
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/STMBoardDocumentation[Documentation]
 
-
-*HAL:*
+HAL:::
 
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/HAL-Function-References[References]
