@@ -10,11 +10,11 @@ Boards:::
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/AuxBMS[AuxBMS]
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/Driver-Controls[Driver Controls]
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/Lights[Lights]
+* link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/CCS[CCS]
 
-CAN Related:::
+CAN:::
 
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/CAN[CAN]
-* link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/CCS[CCS]
 
 STM:::
 
