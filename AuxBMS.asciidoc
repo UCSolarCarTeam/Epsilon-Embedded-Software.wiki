@@ -14,7 +14,7 @@ There are 4 contactors on the battery circuit:
     4. Array - The only contactor that is separate from the battery pack. This contactor opens and closes with the charging contactor, and disconnects the array from the battery pack.
     
     
-image:Epsilon-Embedded-Software/Documentation/References/ContactorSetup.jpg[]
+image:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/blob/master/Documentation/References/ContactorSetup.jpg[]
 
 For fault situations, all contactors should be switched off.
 
