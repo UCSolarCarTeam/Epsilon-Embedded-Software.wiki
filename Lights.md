@@ -1,3 +1,0 @@
-Lights stuff
-test
-test
