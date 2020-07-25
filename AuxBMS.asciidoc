@@ -31,7 +31,7 @@ image:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/blob/master/Do
 image:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/blob/master/Documentation/References/PrechargeEx3.jpg[]
 
 At around 90% to 95% capacity, the contactor is then closed. 
-This will insure that there is less voltage across the closing contactors and that there will be little to no inrush current.
+This will ensure that there is less voltage across the closing contactors and that there will be little to no inrush current.
 
 image:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/blob/master/Documentation/References/PrechargeEx5.jpg[]
 
