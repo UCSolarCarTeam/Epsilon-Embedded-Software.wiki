@@ -1,0 +1,28 @@
+# Using the CANdapter
+
+The https://www.ewertenergy.com/products.php?item=candapter[CANdapter] is a USB device that allows you to plug into the CAN bus and see/send live CAN messages in the system. In addition, the CANdapter also allows you to flash the Orion BMS with custom profiles.
+
+## LEDs
+
+There are two LEDs on the CANdapter - Green (Activity) and Red (Error).
+
+* The green LED flashes when a message was successfully sent or received by the CANdapter
+*  The red LED indicates either that a CANBUS error frame was received (flashing) or that the chip is in error passive state, meaning that too many transmit /receive CANBUS errors have occurred (solid).
+** A common reason that an error occurs is due to the CAN network not having terminating resistors (two 120ohm resistors in parallel for a total of 60 ohms) - verify your network with a multimeter or ask an electrical member to help.
+
+## The CANdapter Anaylzer
+
+(Image of CANdapter Anaylzer software here)
+
+The https://www.ewertenergy.com/products.php?item=candapter&page=utilities[CANdapter anaylzer] is a tool that can display the messages that the CANdapter sees, and let you send your own CAN messages to the network.
+
+To use:
+
+. Plug in your CANdapter into your CAN network (i.e directly into the board you are debugging or into a network via CAN splitter)
+. Plug the CANdapter into your computer via USB and select it from the CANdapter dropdown.
+. Set your bitrate (usually 500 kps)
+. Hit Start - You should then see the messages being sent across the system with their contents
+. If you want to send your own message, enter the ID, Length, and message contents (in binary _(I can't remember if there's a way to do it in hex)_), and hit the "Send Message" button.
+
+## The Orion BMS software
+
