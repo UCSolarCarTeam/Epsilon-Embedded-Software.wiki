@@ -14,7 +14,7 @@ Boards:::
 CAN:::
 
 * link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/CAN[CAN]
-* link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/CANdapter[Using the CANdapter]
+* link:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/wiki/Using-the-CANdapter[Using the CANdapter]
 
 STM:::
 
