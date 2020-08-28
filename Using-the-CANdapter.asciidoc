@@ -2,7 +2,7 @@
 
 The https://www.ewertenergy.com/products.php?item=candapter[CANdapter] is a USB device that allows you to plug into the CAN bus and see/send live CAN messages in the system. In addition, the CANdapter also allows you to flash the Orion BMS with custom profiles.
 
-image:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/blob/master/Documentation/References/candapter.PNG
+image:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/tree/user/bill-luu/SFT-38-CANdapter-Wiki-Images/Documentation/References/candapter.PNG
 
 ## LEDs
 
@@ -14,7 +14,7 @@ There are two LEDs on the CANdapter - Green (Activity) and Red (Error).
 
 ## The CANdapter Anaylzer
 
-image:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/blob/master/Documentation/References/candapteranalyzer.PNG
+image:https://github.com/UCSolarCarTeam/Epsilon-Embedded-Software/tree/user/bill-luu/SFT-38-CANdapter-Wiki-images/Documentation/References/candapteranalyzer.PNG
 
 The https://www.ewertenergy.com/products.php?item=candapter&page=utilities[CANdapter anaylzer] is a tool that can display the messages that the CANdapter sees, and let you send your own CAN messages to the network.
 
