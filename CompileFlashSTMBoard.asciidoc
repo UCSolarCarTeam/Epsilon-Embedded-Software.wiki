@@ -73,7 +73,7 @@ To load the `.elf` file onto the board, enter the `build/` directory.
 
 3. Scan for the probe with `target extended-remote /dev/ttyACM<X>`, using the value earlier.
 
-4. Use monitor `swdp_scan`. If the device is not powered on, this will return nothing. In that case use `monitor tpwr enable`, and scan again.
+4. Use `monitor swdp_scan`. If the device is not powered on, this will return nothing. In that case use `monitor tpwr enable`, and scan again.
 
 5. Attach the process with `attach <Y>`, <Y> being the output value from `swdp_scan` - typically 1.
 
