@@ -33,6 +33,8 @@ Note: If you are working on a project that already has the board configured, the
 
 5. Name the project, set the project location, and change the Toolchain/IDE to SW4STM32. *If this isn’t done, CubeMX2Makefile won’t work!* CubeMX2Makefile looks for an SW4STM32 project which was created by CubeMX. If the Toolchain/IDE is not set to SW4STM32, it will be in the format of a different IDE, not CubeMX. For example, EWARM is for the IAR Embedded Workbench IDE and CubeMX2Makefile will not know what to do with that format.
 
+*2022 Edit: Toolchain/IDE to Makefile!*
+
 6. Make note of the Toolchain Folder Location, which will also be the project folder location.
 
 7. Click OK and download any dependencies that are needed, then click OK again.
